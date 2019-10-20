@@ -37,9 +37,9 @@ At the end of the course, the student should be able to:
 1. Network Security
 1. Data Security
 1. Physical Security
-1. Human Security
-1. Personal Security
-1. Community Security
+1. * Human Security
+* 1. Personal Security
+* 1. Community Security
 1. National Security
 1. Human Safety
 1. Procedures / Policies
